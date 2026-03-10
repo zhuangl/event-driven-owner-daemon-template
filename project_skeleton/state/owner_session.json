@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "continuity_mode": "cli_resume",
+  "status": "inactive",
+  "thread_id": null,
+  "created_at": null,
+  "updated_at": null,
+  "fresh_launch_count": 0,
+  "resume_count": 0,
+  "continuity_resets": 0,
+  "last_launch_mode": null,
+  "last_event_key": null,
+  "owner_brief_hash": null
+}

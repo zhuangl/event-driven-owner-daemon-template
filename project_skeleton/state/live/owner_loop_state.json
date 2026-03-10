@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "worker": "owner_loop",
+  "updated_at": null,
+  "iteration": 0,
+  "interval_seconds": 60,
+  "last_event_kind": "idle-no-active-jobs",
+  "last_event_key": "idle:template",
+  "last_event_summary": "Template idle state.",
+  "watch_job_count": 0,
+  "active_task_id": null,
+  "last_transaction_status": "idle",
+  "last_transaction_summary": "Template idle tick.",
+  "owner_thread_id": null
+}

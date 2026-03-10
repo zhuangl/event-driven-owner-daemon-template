@@ -1,5 +1,27 @@
 # Event-Driven Owner Daemon Template
 
+**English**
+
+This repository presents a two-layer Codex operating pattern for long-running
+projects. A background owner loop handles monitoring, deterministic local
+actions, and only triggers `resume` on the same persistent owner thread when
+bounded model reasoning is genuinely needed; the foreground session stays free
+for user interaction, short tasks, monitoring, and route discussion. The main
+advantage is that it separates scheduling, memory continuity, and durable
+handoff: routine work becomes scriptable and cheap, thread continuity saves
+token-heavy rereads, and even after interruption a new thread can rebuild
+working memory from repository state instead of starting blind.
+
+**中文**
+
+这个仓库展示的是一种面向长期复杂任务的双层 Codex 架构：底层由持续运行的
+owner loop 负责监控状态、执行本地确定性动作，并且只在确有必要时才对同一条
+persistent owner thread 执行 `resume`；上层前台会话则专注于用户交互、短任务、
+运行监控和路线讨论。它的核心优势在于把“调度”“连续记忆”“持久交接”三件事
+分开处理：例行工作尽量脚本化、低成本完成；需要延续推理时复用同一线程、减少
+重复读上下文的 token 消耗；即使中断或 reset，也能依靠仓库中的 durable handoff
+快速重建工作记忆，而不是从零开始。
+
 This repository is a shareable starter package for the
 `event-driven-owner-daemon` pattern.
 

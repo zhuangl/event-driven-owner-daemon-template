@@ -11,6 +11,22 @@ It contains two parts:
   - a minimal repository skeleton that demonstrates the file surfaces and loop
     layout needed by the pattern without project-specific logic
 
+## 30-Second Start
+
+1. Copy `skill/event-driven-owner-daemon/` into `~/.codex/skills/`.
+2. Copy `project_skeleton/` into a new repository.
+3. Replace `ROADMAP.md`, `DECISIONS.md`, and `results/current/OWNER_BRIEF.md`
+   with your own project's mission and handoff.
+4. Add one deterministic local action.
+5. Run:
+
+```bash
+python3 scripts/run_owner_loop.py --repo-root .
+```
+
+If the loop stays idle without trying to wake the model, the base setup is
+working.
+
 ## What this pattern is for
 
 Use this pattern when a project has:
@@ -129,3 +145,7 @@ operating contract:
 - local-action-first execution
 
 That is what this template exports.
+
+## License
+
+This repository is released under the MIT License. See [LICENSE](LICENSE).
